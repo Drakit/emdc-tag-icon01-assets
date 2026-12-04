@@ -1,9 +1,9 @@
 {
-  "version": "4.3.0",
-  "estado": "LISTO_PARA_PUBLICAR_NO_PUBLICADO",
+  "version": "4.5.0",
+  "estado": "PUBLICADO_VERIFICADO",
   "repository_expected": "Drakit/emdc-tag-icon01-assets",
   "branch": "main",
-  "specialized": 169,
+  "specialized": 175,
   "general": 15,
   "catalogo": [
     {
@@ -4587,5 +4587,39 @@
     "Autobuses": "🚌",
     "Motocicletas": "🏍️"
   },
-  "source": "EMDC-TAG-ICON01 V4.2: WebP recortados de láminas conceptuales, no fotos originales verificadas"
+  "source": "EMDC-TAG-ICON01 V4.2: WebP recortados de láminas conceptuales, no fotos originales verificadas",
+  "original_specialized": 169,
+  "rally_extra": [
+    {
+      "etiqueta": "Rally automóviles",
+      "archivo_imagen": "assets/rally-automoviles.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    },
+    {
+      "etiqueta": "Rally raid Camiones",
+      "archivo_imagen": "assets/rally-camiones.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    },
+    {
+      "etiqueta": "Rally raid Motocicletas",
+      "archivo_imagen": "assets/rally-motocicletas.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    },
+    {
+      "etiqueta": "Rally raid Quads",
+      "archivo_imagen": "assets/rally-quads.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    },
+    {
+      "etiqueta": "Rally raid SSV/UTV",
+      "archivo_imagen": "assets/rally-ssv-utv.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    },
+    {
+      "etiqueta": "Rally raid Pickups",
+      "archivo_imagen": "assets/rally-pickups.webp",
+      "estado_grafico": "CANDIDATO_REALISTA_PUBLICADO"
+    }
+  ],
+  "publicado_commit": "c832b854ea2d155f16f06e317005bff53f062d08"
 }
