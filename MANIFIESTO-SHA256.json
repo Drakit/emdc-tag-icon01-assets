@@ -1,0 +1,689 @@
+{
+  "version": "4.3.0",
+  "files": {
+    "README.md": {
+      "sha256": "357ccec4fbe9511522361c133c27dbddc77129ba108f0543f7e818bc05dac7ca",
+      "bytes": 1008
+    },
+    "assets/emdc-aero-aviones-acrobaticos.webp": {
+      "sha256": "f994617a4200f89dec766e80eea44ef96d4a7845c61ea98106c14d5f52b874c1",
+      "bytes": 2804
+    },
+    "assets/emdc-aero-aviones-agricolas.webp": {
+      "sha256": "15e34330dcab52aa855645524332d6b22f69f0fc87f99de601e89fc80dd734e4",
+      "bytes": 2894
+    },
+    "assets/emdc-aero-aviones-comerciales.webp": {
+      "sha256": "d3a5a75b8a9ffeaea2c79b5a3a1c842d8dd1d83c7dfda7fc47673aeaaa870849",
+      "bytes": 2184
+    },
+    "assets/emdc-aero-aviones-de-carga.webp": {
+      "sha256": "1f9fb4eb345a5d67d1a43f6a861a8237b86ad70b73075a6d73a02c07f390d38d",
+      "bytes": 2062
+    },
+    "assets/emdc-aero-aviones-de-combate.webp": {
+      "sha256": "a094391d7cc7e1c041724d3cb266a5b7101bfa34b30c8befc9d5d42910b00bc9",
+      "bytes": 2086
+    },
+    "assets/emdc-aero-aviones-ejecutivos.webp": {
+      "sha256": "0e9dff50958e3662eec9f86810e988be096911e50458028b8fc9cdb208347347",
+      "bytes": 2358
+    },
+    "assets/emdc-aero-aviones-historicos.webp": {
+      "sha256": "45e68607652b4f52c2e1c2e360387804899d5751f2c0122070478f5a15fa1e5b",
+      "bytes": 2620
+    },
+    "assets/emdc-aero-biplanos.webp": {
+      "sha256": "4df17b3688f7ab849ee21f643ee0d1d6925d1108edefce3c9c2e5e682752d88a",
+      "bytes": 3490
+    },
+    "assets/emdc-aero-dirigibles.webp": {
+      "sha256": "de09fbe0365a4e95fcb0b3f11cff47522bf53e36324db66c542bd6a6ddf416b3",
+      "bytes": 2286
+    },
+    "assets/emdc-aero-drones-aereos.webp": {
+      "sha256": "c2ff28f9cc5880903aac9b5f5bab55efb9aa437bf0662f6408dec2109b35dbe2",
+      "bytes": 2632
+    },
+    "assets/emdc-aero-helicopteros.webp": {
+      "sha256": "3e3dfdbff73c436c1611560c09b01a3efa1cb909831cc6a4ad073e616900a919",
+      "bytes": 3228
+    },
+    "assets/emdc-aero-hidroaviones.webp": {
+      "sha256": "64bd12d770d4b699ffacb7d3a976bfbf3b9075da2fa779af7f7f27677162dde2",
+      "bytes": 2892
+    },
+    "assets/emdc-aero-planeadores.webp": {
+      "sha256": "5a68d5309f1d129fec755652cea3d3a771cf0d8763025c21f540ad182421bf56",
+      "bytes": 2106
+    },
+    "assets/emdc-auto-comp-dragsters.webp": {
+      "sha256": "78aae61b426f4f2d93e441f64f7a68c61346fcc413decfcca360c7e9cd213aa0",
+      "bytes": 2956
+    },
+    "assets/emdc-auto-comp-formula-1.webp": {
+      "sha256": "b6d295992e3d3d84d0380b01c7bb920df1a1c210ec3b4eccc0cf0c8c29e1009a",
+      "bytes": 3088
+    },
+    "assets/emdc-auto-comp-gt-de-competicion.webp": {
+      "sha256": "5d2a7e368ecdfd9527931db1da34f413f770d2937c964dc091cfd5903b6bcada",
+      "bytes": 3558
+    },
+    "assets/emdc-auto-comp-hillclimb.webp": {
+      "sha256": "639be72dc13b37a740111462b98730a388d1227c51b99f1122fba5ea560052be",
+      "bytes": 3288
+    },
+    "assets/emdc-auto-comp-karts.webp": {
+      "sha256": "0b007c2cb0b12c148a4cb3e80db41db0e651810be75d5f5cba6343608116bd37",
+      "bytes": 3400
+    },
+    "assets/emdc-auto-comp-monoplazas.webp": {
+      "sha256": "962947488ac23b0eaaf0650c290bdcd7fb06a129338480c550b9f1bdd760293f",
+      "bytes": 2910
+    },
+    "assets/emdc-auto-comp-nascar.webp": {
+      "sha256": "9ea0dde56b3d8c4e1a73cbefb171ae72a5eb7eaa0bbf123ed5e5579bbf236e96",
+      "bytes": 4016
+    },
+    "assets/emdc-auto-comp-rally-raid.webp": {
+      "sha256": "3ec4dc9b173e0be7c29ba4597164a4afd31411969ff324145df09c878ecb82d7",
+      "bytes": 3600
+    },
+    "assets/emdc-auto-comp-rally.webp": {
+      "sha256": "3b614ff39829b3a46ae5a4ff5f8f9e95595322e0e837f79798ffed27b195f353",
+      "bytes": 3416
+    },
+    "assets/emdc-auto-comp-resistencia.webp": {
+      "sha256": "f66bf58619bd7e3e62ac844851ae4ee78a19040e88bdad7e197da5cfe8729689",
+      "bytes": 3360
+    },
+    "assets/emdc-auto-comp-stock-cars.webp": {
+      "sha256": "c2c589e486b49d6ab1de6f5108b8b27b7cebb9f51dafe0100740dbebc8d7d75e",
+      "bytes": 3338
+    },
+    "assets/emdc-auto-comp-turismos-de-competicion.webp": {
+      "sha256": "14506bcbd63278c6e10f30fbbf5b2ea288bdf5801049b180a5dcf8ea9c5f6fb4",
+      "bytes": 3280
+    },
+    "assets/emdc-auto-tipo-autocaravanas.webp": {
+      "sha256": "92e076015040e2223e47d2628c0298ff8ca7451afcf67e1281a06868b1576086",
+      "bytes": 3150
+    },
+    "assets/emdc-auto-tipo-automoviles-antiguos.webp": {
+      "sha256": "b416959aed0b29b1ee1de13530196065c640ccf644349ed1f3ee5df841e40b60",
+      "bytes": 3730
+    },
+    "assets/emdc-auto-tipo-automoviles-electricos.webp": {
+      "sha256": "b934d153dc46bdf7678fcae0c16a3278b72e1420d039d4f0c5133c80eb2de1fc",
+      "bytes": 3128
+    },
+    "assets/emdc-auto-tipo-coupes.webp": {
+      "sha256": "da04d8f67964a9ca5aeca2cc5ba89978e97c022b55bd899051bc2f6136953415",
+      "bytes": 2518
+    },
+    "assets/emdc-auto-tipo-deportivos.webp": {
+      "sha256": "863e3a10fbbc0721e5fa56225a9247ea6d0c5278ff1e852a0bdbb3c3fbf9bd07",
+      "bytes": 3554
+    },
+    "assets/emdc-auto-tipo-descapotables.webp": {
+      "sha256": "e3189b2cabac7d61075e3acbd037201286f40a39a5733d65f0973140e1c30c49",
+      "bytes": 2716
+    },
+    "assets/emdc-auto-tipo-familiares.webp": {
+      "sha256": "37d632ee945561743be77fc10a2f6256d2c1d626406659a0ad99acfc66ba46f2",
+      "bytes": 2716
+    },
+    "assets/emdc-auto-tipo-furgonetas.webp": {
+      "sha256": "4688639fec7a8ed63064e13f151000e71186f5700f754cb9a3b93bda72118f71",
+      "bytes": 2872
+    },
+    "assets/emdc-auto-tipo-hatchbacks.webp": {
+      "sha256": "d60aee4051847a8084de2898ffe77d73d229bdd618e124161e2afd597b740e3c",
+      "bytes": 2758
+    },
+    "assets/emdc-auto-tipo-hot-rods.webp": {
+      "sha256": "8d76f1e7490e47f3354113c04d24a11b5081a1f756615a8fa157db7fd4a7eceb",
+      "bytes": 3586
+    },
+    "assets/emdc-auto-tipo-limusinas.webp": {
+      "sha256": "f4f124873c278b278b091e30f169e9ff2d14fc781fa70f6cca76b7c9d4752dce",
+      "bytes": 2232
+    },
+    "assets/emdc-auto-tipo-microcoches.webp": {
+      "sha256": "42b7f6421fc7a384b17341528564d24a35450722003bd99ab74d34f49049ecde",
+      "bytes": 2356
+    },
+    "assets/emdc-auto-tipo-monovolumenes.webp": {
+      "sha256": "aade755459a14c4517e4d4a9f456bba4b358ad38fd2385627be0fab4f5852f91",
+      "bytes": 3034
+    },
+    "assets/emdc-auto-tipo-muscle-cars.webp": {
+      "sha256": "a5a4a4cbc24f655c6a41c878e0912427c0c39ed05f67214a63e4f2956e422a89",
+      "bytes": 3310
+    },
+    "assets/emdc-auto-tipo-pickups.webp": {
+      "sha256": "e59109758c8b20c20e7237807f252849a42ada8f8622a442bcda774b38c3ae59",
+      "bytes": 3228
+    },
+    "assets/emdc-auto-tipo-prototipos-automotrices.webp": {
+      "sha256": "5a95283d993466307c01b70113fbffb630031f09d1cb04fa8147c949cb183396",
+      "bytes": 3522
+    },
+    "assets/emdc-auto-tipo-roadsters.webp": {
+      "sha256": "4163d046f749b7dc71dfdfa46acc6fac4e6a01cfaf9e73b933ea0f0b9aa65507",
+      "bytes": 2800
+    },
+    "assets/emdc-auto-tipo-sedanes.webp": {
+      "sha256": "3cfc3182544b768a42c231ddc4bca85fff6aa9315e06e27c4be568d11481fad8",
+      "bytes": 2704
+    },
+    "assets/emdc-auto-tipo-superdeportivos.webp": {
+      "sha256": "59c948a8d1734eb12b980fea0699220c426225dc4360aef0fe9d8baee5e74bed",
+      "bytes": 3686
+    },
+    "assets/emdc-auto-tipo-suv.webp": {
+      "sha256": "a64cccc5347e7208db0a8f31988e067b8b8cd718861716bce26e7c6e715a59bd",
+      "bytes": 3032
+    },
+    "assets/emdc-auto-tipo-taxis.webp": {
+      "sha256": "7ac75081b09e04df5886bf301e0392a7140b75db14d78db31074e8389cc04fdc",
+      "bytes": 3398
+    },
+    "assets/emdc-auto-tipo-todoterrenos.webp": {
+      "sha256": "dabbfa03427adb7d8c6b3421bd100488693b6d027d6c80c183a43529ec19bbdd",
+      "bytes": 3192
+    },
+    "assets/emdc-barco-barcos-historicos.webp": {
+      "sha256": "228c7137cb931f77e945cf4215d98c5b6c1fbb3e457791b682efe24e09cc59a8",
+      "bytes": 4130
+    },
+    "assets/emdc-barco-buques-de-guerra.webp": {
+      "sha256": "a8de90584cea1044ce50c43b9ada2b88f231056d3fba50476f6885fa979ce502",
+      "bytes": 2942
+    },
+    "assets/emdc-barco-ferris.webp": {
+      "sha256": "93369390c00f79c43a6d68568f9cb9f25987b1749b0013ea13020b044db0332d",
+      "bytes": 3318
+    },
+    "assets/emdc-barco-lanchas.webp": {
+      "sha256": "a50f6ec3af7b19a8bbe47a4aeca459ac614ec9ea385d23e4b834222d75e2bf36",
+      "bytes": 2632
+    },
+    "assets/emdc-barco-patrulleras.webp": {
+      "sha256": "a9056fd72eb2955e3d3ea0995e94ea401747001fb3d1689e22c395eec28209d7",
+      "bytes": 2928
+    },
+    "assets/emdc-barco-pesqueros.webp": {
+      "sha256": "576cd655f36ed39ae483a6ceebdc66a10510200c3f5b8fc98ab501b23e445e6e",
+      "bytes": 3656
+    },
+    "assets/emdc-barco-petroleros.webp": {
+      "sha256": "b15f6927692f9d28fae53fa914396bc3d41ce54724c612135f316d2fcf934b8a",
+      "bytes": 3130
+    },
+    "assets/emdc-barco-portacontenedores.webp": {
+      "sha256": "c9c009bf364e6095cee8559be8de2c7db69b30afacd73a7b26445ede6a3845cb",
+      "bytes": 3772
+    },
+    "assets/emdc-barco-remolcadores.webp": {
+      "sha256": "89109063be8912255ca9e2ddb211b7a5b1b1b8d78bd7afdd3d00dad53c6b11e9",
+      "bytes": 3546
+    },
+    "assets/emdc-barco-submarinos.webp": {
+      "sha256": "66341c0f69f0970d2fe89e25925696aecf5f39280aafb496ec2820705ba3ea91",
+      "bytes": 2304
+    },
+    "assets/emdc-barco-transatlanticos.webp": {
+      "sha256": "17d43ed2d2c39b7be8d61cfc53a9222ea61e2767d40285487276459bd99c743c",
+      "bytes": 3756
+    },
+    "assets/emdc-barco-veleros.webp": {
+      "sha256": "98510cdf7d6c69caa5552f6a25e7dc8775bac79a298cd6a71238d8b6d37aeef6",
+      "bytes": 2142
+    },
+    "assets/emdc-bus-autobuses-articulados.webp": {
+      "sha256": "8f675d3a9bf77c8937e11310115b377e3f22bead2a9baed3d3072ea7abe4ff79",
+      "bytes": 3358
+    },
+    "assets/emdc-bus-autobuses-clasicos.webp": {
+      "sha256": "2c08dfaf81a8da117dffd9ef0de1cdae9d3c6783e093b77a8480447a222e6bca",
+      "bytes": 3854
+    },
+    "assets/emdc-bus-autobuses-de-dos-pisos.webp": {
+      "sha256": "ecff69a2230879b45d26588b71041d9c7c9fc28b8063ba1abb528c8d6c6734a9",
+      "bytes": 3756
+    },
+    "assets/emdc-bus-autobuses-escolares.webp": {
+      "sha256": "0e366db113c5145a0c9b6895089b004c6025d8f23c7cf93f9476b3651f48e9f9",
+      "bytes": 4176
+    },
+    "assets/emdc-bus-autobuses-interurbanos.webp": {
+      "sha256": "9d541a8ae7f5d3ca68020fa86e66824af02a75992aabbd7a934a7902fceadd80",
+      "bytes": 3380
+    },
+    "assets/emdc-bus-autobuses-urbanos.webp": {
+      "sha256": "9ec02851925981b80f6af9bc6cb91631cd574359b347a9f105c417819675e35d",
+      "bytes": 3962
+    },
+    "assets/emdc-bus-autocares.webp": {
+      "sha256": "b181b8bc77d142d85134695c50db0960d5f06f46ec49ebe3c01ecf095990924f",
+      "bytes": 3400
+    },
+    "assets/emdc-bus-microbuses.webp": {
+      "sha256": "5fd1a15aae456bf16e4c5bb48e5215c3b836dc1cdc7a5f45f2c9f68ed7b91266",
+      "bytes": 3018
+    },
+    "assets/emdc-bus-trolebuses.webp": {
+      "sha256": "6bded5515d2d91b038d11cf9c932e83b8079ee25278fb4f420a408ea9af452ac",
+      "bytes": 3334
+    },
+    "assets/emdc-camion-camiones-articulados.webp": {
+      "sha256": "35c34a2d1216723321b2dff1a51bfc34738d33025e9b0ef7c3ee938db06bd12f",
+      "bytes": 2358
+    },
+    "assets/emdc-camion-camiones-cisterna.webp": {
+      "sha256": "2dbd9dd03028fda45734a7c2ee4e50b50e91a909c70dbef81d6c2e2172983c3b",
+      "bytes": 2750
+    },
+    "assets/emdc-camion-camiones-de-reparto.webp": {
+      "sha256": "f46bf60aff648b41cffbfd829885072c46409a22615115930405824f95a9b5b1",
+      "bytes": 2630
+    },
+    "assets/emdc-camion-camiones-forestales.webp": {
+      "sha256": "0c8538e07ffa8ed4e26dbe832c5c241522b3d437c0a56a93b7483b93e6fc1cd6",
+      "bytes": 2920
+    },
+    "assets/emdc-camion-camiones-frigorificos.webp": {
+      "sha256": "48c840a4e47d11418512d29ad8f943f86a4018eb360582311f3e9017d355fd23",
+      "bytes": 2624
+    },
+    "assets/emdc-camion-camiones-grua.webp": {
+      "sha256": "14295fa42cecd1399a393f70ff91f64e476596d95b3ac678a6f8188729cd910b",
+      "bytes": 3142
+    },
+    "assets/emdc-camion-camiones-mineros.webp": {
+      "sha256": "57918e779734765d67be5e456944c2c1a834d6e3f9e447b7ffd84ce8e943b9f9",
+      "bytes": 3456
+    },
+    "assets/emdc-camion-camiones-plataforma.webp": {
+      "sha256": "fbeae8e1953cdac8790c7641dd7b1676b93cc9aa75861083711d5126f62030ff",
+      "bytes": 2010
+    },
+    "assets/emdc-camion-camiones-portacoches.webp": {
+      "sha256": "6704ea217078784dd5c16aa97f155492985314dd9ef43e6a314785e667651022",
+      "bytes": 3112
+    },
+    "assets/emdc-camion-camiones-portacontenedores.webp": {
+      "sha256": "436c7e67f38ab9e4ccf2babeb02cdb98790e709c45b818a615b73af2e5b88c56",
+      "bytes": 2510
+    },
+    "assets/emdc-camion-camiones-rigidos.webp": {
+      "sha256": "4ddc36a662df1605eb0735a0446ccf2786fab5960b86e9b786784fe8c7012e7b",
+      "bytes": 2228
+    },
+    "assets/emdc-camion-camiones-volquete.webp": {
+      "sha256": "0f06d9e55495bd818cebde23609980afdb106f6e65e099687b85b4a153b79fda",
+      "bytes": 2658
+    },
+    "assets/emdc-camion-hormigoneras.webp": {
+      "sha256": "1690ebba68f3ba16c5f201a4e493a6679a79d7eb8ef7bfd83253b767eb7a249d",
+      "bytes": 2916
+    },
+    "assets/emdc-camion-tractocamiones.webp": {
+      "sha256": "97de2b00951a2bff7f599723b90187a34361dad28a5d004dcd86e477fbc95d00",
+      "bytes": 2340
+    },
+    "assets/emdc-colec-comparativas-de-escalas.webp": {
+      "sha256": "0ede80df3fbce139e9653b8092fb9d8f924160a0a8f509a7cd54db483be21ce8",
+      "bytes": 2932
+    },
+    "assets/emdc-colec-ediciones-limitadas.webp": {
+      "sha256": "3c9dbbfecfa82ac0a6db72053f941fc0732c5707fd41a182ddf06ccb0063a840",
+      "bytes": 2590
+    },
+    "assets/emdc-colec-embalajes-originales.webp": {
+      "sha256": "ce2f3c21b482308af10d1c3b81aa66e0537ae10634e8425ae22bf5537620c7df",
+      "bytes": 3098
+    },
+    "assets/emdc-colec-fichas-tecnicas.webp": {
+      "sha256": "3e998a85395491e809781366debd31704b1385e8ba6230206d9a014a889f2766",
+      "bytes": 2784
+    },
+    "assets/emdc-colec-historia-del-fabricante.webp": {
+      "sha256": "cc79039544833fffba3fde3392b9e4b4ae7a81b93139253cdc363b7ea85cf64c",
+      "bytes": 4176
+    },
+    "assets/emdc-colec-miniaturas-diecast.webp": {
+      "sha256": "7fa8a79d14e11a18fa231432271ab535049119322601be19ec06d461c0f62635",
+      "bytes": 2764
+    },
+    "assets/emdc-colec-prototipos-de-miniaturas.webp": {
+      "sha256": "e982a127990b40f54004fabfb08ed699c392f2fa26023fdf54a074abb0bfa108",
+      "bytes": 2564
+    },
+    "assets/emdc-colec-restauracion-de-miniaturas.webp": {
+      "sha256": "20869b91396851d8067d660cee9ab8d72f89173879585473fb1f678a19de4938",
+      "bytes": 3718
+    },
+    "assets/emdc-colec-series-de-miniaturas.webp": {
+      "sha256": "917cc4187f59cd36280cedcca3eef74f5090d536f7ff6b5d04d05652be88b588",
+      "bytes": 3642
+    },
+    "assets/emdc-colec-variantes-de-color.webp": {
+      "sha256": "05ff1dcf6958968707f229cc990760159128179316f0baa28886608546a9d953",
+      "bytes": 3156
+    },
+    "assets/emdc-colec-variantes-de-decoracion.webp": {
+      "sha256": "2680d6d0cac98d83de3ac6bbad914d59a50fd2e7a1ad689a0fd28eff37ac32bf",
+      "bytes": 3574
+    },
+    "assets/emdc-colec-variantes-de-ruedas.webp": {
+      "sha256": "c44f5390f844705da865ec43220e1076ea024008b1b88ac24ac61bf1de297679",
+      "bytes": 2990
+    },
+    "assets/emdc-emerg-ambulancias.webp": {
+      "sha256": "822586b72dc6e809e943fba7904c609301af80fdf147626dc9cbcbc83aeeb54d",
+      "bytes": 3444
+    },
+    "assets/emdc-emerg-autobombas.webp": {
+      "sha256": "6fc92a1defb130462ba6d4bcbd5a88974c899d3913f87cfde76569f6f567654a",
+      "bytes": 4394
+    },
+    "assets/emdc-emerg-camiones-de-bomberos-con-escalera.webp": {
+      "sha256": "118ac22a526fa6486fa97e03452e794f42b6b7fc9a9ab2836f425c344f736a9b",
+      "bytes": 4958
+    },
+    "assets/emdc-emerg-gruas-de-auxilio.webp": {
+      "sha256": "6e6e2c8993c06f7d80a20aec6895c6e5c1774afd626109b5fd5d3b536c29c09d",
+      "bytes": 3758
+    },
+    "assets/emdc-emerg-guardacostas.webp": {
+      "sha256": "dd7334b113479b895761c6e38e73974d01af141b0cad75c2014911650f098cb8",
+      "bytes": 3098
+    },
+    "assets/emdc-emerg-helicopteros-de-rescate.webp": {
+      "sha256": "461cd6e0d6cb433037b900b7a0d3f92e84c7661d2647225ce907357101c7fdd2",
+      "bytes": 3606
+    },
+    "assets/emdc-emerg-motocicletas-policiales.webp": {
+      "sha256": "4c868f80a9036c66853ab305ba22bc3734d6579e7a46f51fda7ad0cdf4b23657",
+      "bytes": 3750
+    },
+    "assets/emdc-emerg-patrullas-policiales.webp": {
+      "sha256": "2d7f986f27cae590a1c85328da3eeb29b7bd0c60a3a1b113672e0be7ec45d4a7",
+      "bytes": 3210
+    },
+    "assets/emdc-emerg-proteccion-civil.webp": {
+      "sha256": "c93cbef29a051e4a1a53e5cc505e764255828829dfd40ddce0af2fcea525a6c5",
+      "bytes": 3186
+    },
+    "assets/emdc-emerg-rescate-urbano.webp": {
+      "sha256": "0b5407b30cdd9c8542171f90fa74580a35ec9bc48372038d874674bf7bb3881b",
+      "bytes": 4056
+    },
+    "assets/emdc-emerg-vehiculos-de-mando.webp": {
+      "sha256": "2e0cf653abf6a326672ca46274c8a21414d9d68d89ccb2bb5ae20c104605393c",
+      "bytes": 3192
+    },
+    "assets/emdc-emerg-vehiculos-forestales-de-incendios.webp": {
+      "sha256": "a4f5e3d9ac54f15efbaf5c4ac17439e14573a414fb4a1bf58da28f0c7c4c4987",
+      "bytes": 4416
+    },
+    "assets/emdc-ferro-automotores.webp": {
+      "sha256": "5855bee85a3f6def5554fd263ff23c5fca11b8df6e65b7767f0adf4427547412",
+      "bytes": 3532
+    },
+    "assets/emdc-ferro-funiculares.webp": {
+      "sha256": "0045df9511389b61359111a557cf0ba625da17a11d064b351d4ec94f4da18ee1",
+      "bytes": 4846
+    },
+    "assets/emdc-ferro-locomotoras-de-maniobras.webp": {
+      "sha256": "34257806316302dc4d282d54fa4ee316b1025aafda8fea8a9340a932707731d9",
+      "bytes": 4326
+    },
+    "assets/emdc-ferro-locomotoras-de-vapor.webp": {
+      "sha256": "7f3c0007d44dfcd34b26688f5164cce08124d25b8bb460c97346c3245f498cbf",
+      "bytes": 4248
+    },
+    "assets/emdc-ferro-locomotoras-diesel.webp": {
+      "sha256": "5b84410db9e8762db90b58a8f5fcdbf2e2cd6a1d654e07c049759485b4d4578e",
+      "bytes": 4282
+    },
+    "assets/emdc-ferro-locomotoras-electricas.webp": {
+      "sha256": "22da2ccb0ebb33945fe3087b99a2116021f485d3c46a10970576cac86067b2c3",
+      "bytes": 3796
+    },
+    "assets/emdc-ferro-metros.webp": {
+      "sha256": "e6d3172b276b5703bdc736ec407b623b89801c8924891f65c87c0b647426b0f4",
+      "bytes": 3760
+    },
+    "assets/emdc-ferro-tranvias.webp": {
+      "sha256": "11534266aaeed17c21c6b428f4467eb343b4e30a0105868e59dab6554c98f2e2",
+      "bytes": 3536
+    },
+    "assets/emdc-ferro-trenes-de-alta-velocidad.webp": {
+      "sha256": "701d2e6cb2a854c2a12bd68dc3f24ab741f25a5323dc3b21d1e3025a63c211c5",
+      "bytes": 3474
+    },
+    "assets/emdc-ferro-trenes-de-mantenimiento.webp": {
+      "sha256": "1acb0d3516088b72684d24db57b8e53ba2e760058a8bd593835a9faad7fba1b5",
+      "bytes": 4256
+    },
+    "assets/emdc-ferro-vagones-cisterna.webp": {
+      "sha256": "bac2f07a8f9f9043931b4b713076f1a1595eebd4eb8def10a9a28935b63a3b40",
+      "bytes": 3648
+    },
+    "assets/emdc-ferro-vagones-de-mercancias.webp": {
+      "sha256": "cc51d756535f7379fad4d11e61bfafd55b07ecdeccd42a9ed02a3a55cb915719",
+      "bytes": 3622
+    },
+    "assets/emdc-ferro-vagones-de-pasajeros.webp": {
+      "sha256": "af2e4c4844d276d784935dd30eea3c1191cb386d5f90733ab3a7e9ace5347fce",
+      "bytes": 3642
+    },
+    "assets/emdc-maq-agr-arados.webp": {
+      "sha256": "705bcf9061a87e7b9b1f5bdafdd5ddfe55dc7024282450b93a89b09b60fe493f",
+      "bytes": 3136
+    },
+    "assets/emdc-maq-agr-cosechadoras.webp": {
+      "sha256": "5cdddd3e91c7642a9e5647acde854064884d572a090e7766030053b3bbe24591",
+      "bytes": 3732
+    },
+    "assets/emdc-maq-agr-cultivadores.webp": {
+      "sha256": "4960d165ca8af6300b4cde04185420b6765e66450b8eda28a062a011418dbf07",
+      "bytes": 3490
+    },
+    "assets/emdc-maq-agr-empacadoras.webp": {
+      "sha256": "ea6b149901fd8410b6a2247127fd4a5920c85d0e3da4f87d4dcffa099bfe8e7b",
+      "bytes": 2930
+    },
+    "assets/emdc-maq-agr-pulverizadoras-agricolas.webp": {
+      "sha256": "08740588e4696832446f660e62eb348e28796454eb63ed9458eac66f80e5c365",
+      "bytes": 3686
+    },
+    "assets/emdc-maq-agr-remolques-agricolas.webp": {
+      "sha256": "190625f11780d8866d73ee644282062f7c94beb6953f66c2fa8bce104529aea6",
+      "bytes": 2982
+    },
+    "assets/emdc-maq-agr-segadoras.webp": {
+      "sha256": "c8d81f1d6aab16c07cc70af15ab552a1901cfd37a44c0d2c03648eb961e762a5",
+      "bytes": 2590
+    },
+    "assets/emdc-maq-agr-sembradoras.webp": {
+      "sha256": "7bd566fd62b3524634c47df9be4d9af49c6ab2c828fd21ec38f2be000492c45f",
+      "bytes": 3318
+    },
+    "assets/emdc-maq-agr-tractores-agricolas.webp": {
+      "sha256": "98707f98f818f259388d68b5b23fdf271636d453829ef9b99399549e4e642049",
+      "bytes": 3524
+    },
+    "assets/emdc-maq-agr-vendimiadoras.webp": {
+      "sha256": "e7e0eac40b8338c0e582db28150d158efc44adb18bf9989a0d9ae1238a5b9338",
+      "bytes": 4020
+    },
+    "assets/emdc-maq-ind-bulldozers.webp": {
+      "sha256": "371e7f5a8d6e4364f7972601ad444d021a09bc609dda737c0eedef38bc0f2324",
+      "bytes": 3528
+    },
+    "assets/emdc-maq-ind-carretillas-elevadoras.webp": {
+      "sha256": "37c24e18dfddd77246943fa6346d44f62ca8d90ae44e1809787672f649d455aa",
+      "bytes": 2982
+    },
+    "assets/emdc-maq-ind-dumpers.webp": {
+      "sha256": "5fd165a859203cb9b80853a89cbb1825641991389ab61bc5415fd032c62cd1f5",
+      "bytes": 3088
+    },
+    "assets/emdc-maq-ind-excavadoras.webp": {
+      "sha256": "fc5518fea371cd70401391cd4f63467220e7af305a3414fedc196454b86bb8dd",
+      "bytes": 3432
+    },
+    "assets/emdc-maq-ind-gruas-moviles.webp": {
+      "sha256": "860ee56dda7d6a78f936421c99559d62f8855dc4d49dda1b0568c39f9e2cda71",
+      "bytes": 3950
+    },
+    "assets/emdc-maq-ind-gruas-torre.webp": {
+      "sha256": "60dfb15e7ff7c5d8a658752e8f1bb1eb7c321337e77adf5f13d70d204e729f21",
+      "bytes": 3452
+    },
+    "assets/emdc-maq-ind-manipuladores-telescopicos.webp": {
+      "sha256": "a4d3bc058b8d2646d6e7b301a8bcffb2c132a5ec8ddaddf451bd3f6178cad610",
+      "bytes": 3414
+    },
+    "assets/emdc-maq-ind-maquinaria-forestal.webp": {
+      "sha256": "143702bf60d693e30f106c504e1beb9b2ff5228c238385d513acc9bb3fa53552",
+      "bytes": 3874
+    },
+    "assets/emdc-maq-ind-minicargadoras.webp": {
+      "sha256": "2934c3f20bf1392c2fbd1fe620cfe7d7163122f3ac6e64da016a923a73faa8ce",
+      "bytes": 3150
+    },
+    "assets/emdc-maq-ind-motoniveladoras.webp": {
+      "sha256": "fe044014f3ac4e6a3a376dcc9282f5d4aa212deb8485bed20696fd68f24d901d",
+      "bytes": 3752
+    },
+    "assets/emdc-maq-ind-palas-cargadoras.webp": {
+      "sha256": "2b65387b4b4cf2b315f01e3d296b4708ccf6b970d923ac73f7957cb8b50c9861",
+      "bytes": 3286
+    },
+    "assets/emdc-maq-ind-pavimentadoras.webp": {
+      "sha256": "40a704d5c59581d4e95f16740cb4ce9d3aa60f338b7c56ca3655af090e324d50",
+      "bytes": 3274
+    },
+    "assets/emdc-maq-ind-perforadoras.webp": {
+      "sha256": "65bfd01de638218a90c7b7a66ca479e3ba9c6ea0af72e802efe69f5a889ef821",
+      "bytes": 3364
+    },
+    "assets/emdc-maq-ind-retroexcavadoras.webp": {
+      "sha256": "3c15c05a9ba91b809661a2a0ab208235dc10bd50bf8755bc390a5701ab581e70",
+      "bytes": 3392
+    },
+    "assets/emdc-maq-ind-rodillos-compactadores.webp": {
+      "sha256": "3c1376e7c2898f4c3d5e0ff0cc2e669db9bd938337aab903742bfca305afe045",
+      "bytes": 2988
+    },
+    "assets/emdc-maq-ind-tuneladoras.webp": {
+      "sha256": "30acb3e97c0fdd167dfc5539a21a1b5ae3a18c49a848ff8b0054136eb18b8b9d",
+      "bytes": 4190
+    },
+    "assets/emdc-mil-ambulancias-militares.webp": {
+      "sha256": "94bac539ca3c686b5f8a46efac481cb8f84e5b4b10e2ef2b738cff564036b2ce",
+      "bytes": 3574
+    },
+    "assets/emdc-mil-artilleria-autopropulsada.webp": {
+      "sha256": "31fd2308692422c7fbcf6c8a1a488a2e61c6b84f7e74f9705df3863dfbd77937",
+      "bytes": 3016
+    },
+    "assets/emdc-mil-camiones-militares.webp": {
+      "sha256": "1150dced2acc60a80c6664da68057e620ebe11700446a4552126ed8b175035ea",
+      "bytes": 3684
+    },
+    "assets/emdc-mil-tanques.webp": {
+      "sha256": "3451bae6137196847974745c24fa45f58be601512fe72a0a4141dd3bb500ff77",
+      "bytes": 3188
+    },
+    "assets/emdc-mil-transportes-blindados.webp": {
+      "sha256": "25aa1b2237408929141e0cd53741563ad44254c0814b9b8de3640207c81db125",
+      "bytes": 3482
+    },
+    "assets/emdc-mil-vehiculos-anfibios.webp": {
+      "sha256": "93c0cfd511dc56587f5931acede447ae7a283d3db49c33d6281e39dd5bc949a9",
+      "bytes": 3996
+    },
+    "assets/emdc-mil-vehiculos-antiaereos.webp": {
+      "sha256": "a1e5629fd1357d92cae74c15d3468302fecbb7fc1d082f80d4037504b3715792",
+      "bytes": 3552
+    },
+    "assets/emdc-mil-vehiculos-de-combate-de-infanteria.webp": {
+      "sha256": "8834cdcb11719f75d107042ad061964fe7bf138824435c4863d0b5d0592c44e8",
+      "bytes": 3874
+    },
+    "assets/emdc-mil-vehiculos-de-reconocimiento.webp": {
+      "sha256": "9e9bb63d1c1d7613044829d5a570860b48c25af93767646db7646acdfb305ac9",
+      "bytes": 3508
+    },
+    "assets/emdc-mil-vehiculos-de-recuperacion-militar.webp": {
+      "sha256": "58d35cf6de48381e40dc07099d45cec4e1f6bf9aecd97f8a6c9599459a4b8b79",
+      "bytes": 4146
+    },
+    "assets/emdc-mil-vehiculos-lanzapuentes.webp": {
+      "sha256": "099b535b59110f7d3020768d3b8db2f1a578506121eb20e931150bf8047d2931",
+      "bytes": 3618
+    },
+    "assets/emdc-mil-vehiculos-tacticos.webp": {
+      "sha256": "353791ab25e23ce8779a3565cbb0d310d6cb64239a656d29381af26c799629c3",
+      "bytes": 3958
+    },
+    "assets/emdc-moto-cafe-racer.webp": {
+      "sha256": "0b99d5edd70941acb7a2358d24bb7e7e4186f84b36601cc3a28ba06e730510de",
+      "bytes": 3976
+    },
+    "assets/emdc-moto-chopper.webp": {
+      "sha256": "1c5ce3343a62c2b99ba2d1e7ce4ca9aeeb976afa0bfdb6e70aa18f5561b605d4",
+      "bytes": 4040
+    },
+    "assets/emdc-moto-ciclomotores.webp": {
+      "sha256": "1bd3837d0363a0af00413afe98c3546e426e85591e8e3648f4515bbf1dd2dd2f",
+      "bytes": 3412
+    },
+    "assets/emdc-moto-cruiser.webp": {
+      "sha256": "a4dafbddf604f4f2e0a69da5b23f426598d7ba736b8ce9c2599e4d1c51251cd1",
+      "bytes": 3746
+    },
+    "assets/emdc-moto-enduro.webp": {
+      "sha256": "0f32754ba630355c2c638a799f9aee1c93f360ef399aebcb5f387dfd29482ab8",
+      "bytes": 3918
+    },
+    "assets/emdc-moto-motocicletas-con-sidecar.webp": {
+      "sha256": "57b83b0f54e53c7d30fd784bee52ea1265c0716c170abd2e371ffab201086438",
+      "bytes": 3800
+    },
+    "assets/emdc-moto-motocicletas-de-competicion.webp": {
+      "sha256": "f0fefcb223bf8a4b4379024dc519dddb3888383f68716fb82346fbb84937be66",
+      "bytes": 4248
+    },
+    "assets/emdc-moto-motocicletas-de-turismo.webp": {
+      "sha256": "ffff1aeed95f789faba53a68fed65667795192c0669d89c0b64a0af81c28831d",
+      "bytes": 3936
+    },
+    "assets/emdc-moto-motocicletas-deportivas.webp": {
+      "sha256": "ae1a40edbf7c31d2b5530ffa7d379afdde3f4f12f2dac8577eabcff0999df6b6",
+      "bytes": 4542
+    },
+    "assets/emdc-moto-motocross.webp": {
+      "sha256": "a5c0cd56dc4d3284dc585777d5e26e97091779473d67ce3241caafa549174372",
+      "bytes": 4084
+    },
+    "assets/emdc-moto-scooters.webp": {
+      "sha256": "f5adc2ffc2a4f364c7efe21b8a57a4662ad6ec41213f4df376d767a54ed5bd54",
+      "bytes": 2808
+    },
+    "assets/emdc-moto-trail-y-aventura.webp": {
+      "sha256": "69585d6368c3dfb806121c2590ef941f55ea9370ae60c4c6857f8bf792d8a726",
+      "bytes": 3800
+    },
+    "catalogo.json": {
+      "sha256": "043b1609053ac0ae4d49338df05c08f3548c4b95af5cbf310e78f834d67a1ea3",
+      "bytes": 216690
+    }
+  }
+}
